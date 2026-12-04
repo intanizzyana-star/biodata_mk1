@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS biodata_pelajar;
+USE biodata_pelajar;
+
+CREATE TABLE IF NOT EXISTS pelajar (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    no_matrik VARCHAR(30) NOT NULL,
+    kelas VARCHAR(50) NOT NULL,
+    telefon VARCHAR(20) NOT NULL
+);
